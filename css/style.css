@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #222222;
+  }
+  
+  .aue-navbar,
+  .aue-footer {
+    background-color: #0b2545;
+  }
+  
+  .aue-navbar .nav-link {
+    color: #ffffff;
+  }
+  
+  .aue-navbar .nav-link:hover,
+  .aue-navbar .nav-link.active {
+    color: #d4a62a;
+    font-weight: bold;
+  }
+  
+  .footer-link {
+    color: #ffffff;
+    text-decoration: none;
+  }
+  
+  .footer-link:hover {
+    text-decoration: underline;
+  }
+  
+  .hero-section {
+    background-color: #0b2545;
+  }
+  
+  .hero-img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+  }
+  
+  .section-title {
+    color: #0b2545;
+    font-weight: bold;
+  }
+  
+  .btn-navy {
+    background-color: #0b2545;
+    color: #ffffff;
+    border: none;
+  }
+  
+  .btn-navy:hover {
+    background-color: #163b69;
+    color: #ffffff;
+  }
+  
+  .btn-gold {
+    background-color: #d4a62a;
+    color: #111111;
+    font-weight: bold;
+    border: none;
+  }
+  
+  .btn-gold:hover {
+    background-color: #b88d1d;
+    color: #111111;
+  }
+  
+  .guide-card {
+    border: 1px solid #dddddd;
+  }
+  
+  .card-photo {
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .carousel-img {
+    height: 360px;
+    object-fit: cover;
+  }
+  
+  .countdown-banner {
+    background-color: #0b2545;
+  }
+  
+  .countdown-box {
+    background-color: #163b69;
+    border-radius: 6px;
+    padding: 12px;
+  }
+  
+  .card-banner {
+    padding: 18px;
+    color: #ffffff;
+    font-weight: bold;
+  }
+  
+  .banner-block6 {
+    background-color: #0b2545;
+  }
+  
+  .banner-block7 {
+    background-color: #1b4332;
+  }
+  
+  .banner-diac {
+    background-color: #b88d1d;
+  }

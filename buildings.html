@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUE Campus Guide | Buildings</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark aue-navbar sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">AUE Campus Guide</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="buildings.html">Buildings</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="clubs.html">Clubs &amp; Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="ask-us.html">Ask Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h1 class="section-title">Campus Buildings &amp; Key Spots</h1>
+        <p class="text-muted">Search by keyword or filter by block to find where you need to go.</p>
+      </div>
+
+      <div class="row g-3 mb-4 align-items-center bg-light p-3 rounded-3 shadow-sm">
+        <div class="col-12 col-md-6">
+          <label for="buildingSearch" class="form-label fw-semibold mb-1">Search a place (e.g., library, prayer, parking, labs):</label>
+          <input type="text" id="buildingSearch" class="form-control" placeholder="Type a room, service, or block...">
+        </div>
+        <div class="col-12 col-md-6">
+          <span class="d-block fw-semibold mb-1">Filter by area:</span>
+          <div class="d-flex flex-wrap gap-2">
+            <button type="button" class="btn btn-sm btn-navy filter-btn active" data-filter="all">All Areas</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="block6">Block 6</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="block7">Block 7</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="diac">DIAC Shared</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4" id="buildingsGrid">
+        <div class="col-12 col-md-6 col-lg-4 building-item" data-category="block6">
+          <div class="card h-100 guide-card">
+            <img src="images/library.jpg" class="card-img-top card-photo" alt="AUE Library on ground floor of Block 6">
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">Block 6 — Ground Floor</span>
+              <h5 class="card-title">AUE Library</h5>
+              <p class="card-text">Quiet study space with textbooks, reading tables, and desktop computer stations for research and exam prep.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 building-item" data-category="block6">
+          <div class="card h-100 guide-card">
+            <img src="images/block6.jpg" class="card-img-top card-photo" alt="Copy Center and Bookstore in Block 6">
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">Block 6 — Ground Floor</span>
+              <h5 class="card-title">Copy Center, Bookstore &amp; Lost and Found</h5>
+              <p class="card-text">Print reports, laminate IDs, pick up course supplies, or check Lost &amp; Found at General Services.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 building-item" data-category="block6">
+          <div class="card h-100 guide-card">
+            <img src="images/student-life.jpg" class="card-img-top card-photo" alt="Student Lounge and Services in Block 6">
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">Block 6 — Ground &amp; 2nd Floor</span>
+              <h5 class="card-title">Student Lounge &amp; Student Services</h5>
+              <p class="card-text">Relax in the ground-floor recreational area, or head to the 2nd floor for advising, registration, and shuttle transport.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 building-item" data-category="block7">
+          <div class="card h-100 guide-card">
+            <img src="images/block7.jpg" class="card-img-top card-photo" alt="Block 7 classrooms and computer laboratories">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Block 7 — Classrooms &amp; Labs</span>
+              <h5 class="card-title">Computer Labs &amp; College Offices</h5>
+              <p class="card-text">Access equipped IT, multimedia, network security, and digital forensics labs plus faculty offices.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 building-item" data-category="block7">
+          <div class="card h-100 guide-card">
+            <img src="images/student-life.jpg" class="card-img-top card-photo" alt="Prayer Rooms on the second floor of Block 7">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Block 7 — 2nd Floor</span>
+              <h5 class="card-title">Male &amp; Female Prayer Rooms</h5>
+              <p class="card-text">Dedicated, clean prayer rooms with ablution areas open to all students, staff, and campus visitors.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 building-item" data-category="diac">
+          <div class="card h-100 guide-card">
+            <img src="images/campus-front.jpg" class="card-img-top card-photo" alt="DIAC Food Court, ATMs, and outdoor courts">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">DIAC Shared Area</span>
+              <h5 class="card-title">Food Court, ATMs, Parking &amp; Court</h5>
+              <p class="card-text">Walking distance from AUE: international restaurants, coffee shops, mini-market, ATMs, free parking lots, and an outdoor basketball court.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="noBuildingResults" class="alert alert-warning text-center mt-4 d-none">
+        No matching campus locations found. Try searching "Block 6", "Library", "Labs", or click "All Areas".
+      </div>
+    </div>
+  </main>
+
+  <footer class="aue-footer text-white py-4 mt-auto">
+    <div class="container">
+      <div class="row g-3 align-items-center">
+        <div class="col-12 col-md-6">
+          <h5 class="mb-1">AUE Campus Guide</h5>
+          <p class="small mb-0 text-light opacity-75">
+            Student-built guide for new students at American University in the Emirates, DIAC, Dubai.
+          </p>
+        </div>
+        <div class="col-12 col-md-6 text-md-end">
+          <a href="buildings.html" class="footer-link me-3">Buildings</a>
+          <a href="services.html" class="footer-link me-3">Services</a>
+          <a href="faq.html" class="footer-link me-3">FAQ</a>
+          <a href="ask-us.html" class="footer-link">Ask Us</a>
+          <p class="small mt-2 mb-0 opacity-75">&copy; 2026 CIT205 Student Project Team. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
